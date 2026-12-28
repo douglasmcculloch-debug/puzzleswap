@@ -1,0 +1,395 @@
+/* ==========================================================
+   HyperEyz Editorial Mirror — PuzzleSwap
+   Nordic Mist minimalist aesthetic · 6 zero-purple palettes
+   Rounded tabs & pills · Solid square-corner (0px) puzzle cards
+   ========================================================== */
+
+:root {
+  --ed-page-bg: #f6f8f9;
+  --ed-surface: #ffffff;
+  --ed-surface-subtle: #f1f5f7;
+  --ed-wash-start: #c3dce3;
+  --ed-wash-end: #dcebef;
+  --ed-wash-solid: #e4f0f3;
+  --ed-wash-ink: #16262f;
+
+  --ed-ink: #15222b;
+  --ed-ink-secondary: #4c5d68;
+  --ed-ink-muted: #7b8c96;
+  --ed-accent: #182a35;
+  --ed-accent-hover: #243e4e;
+  --ed-accent-text: #ffffff;
+  --ed-line: #e2e8ec;
+  --ed-line-strong: #c7d3da;
+
+  /* Map PuzzleSwap variables to calm editorial palette */
+  --bg: var(--ed-page-bg) !important;
+  --surface: var(--ed-surface) !important;
+  --surface-tile: var(--ed-surface-subtle) !important;
+  --border: var(--ed-line) !important;
+  --border-strong: var(--ed-line-strong) !important;
+  --text: var(--ed-ink) !important;
+  --text-soft: var(--ed-ink-secondary) !important;
+  --text-muted: var(--ed-ink-muted) !important;
+
+  --blue: var(--ed-accent) !important;
+  --blue-hover: var(--ed-accent-hover) !important;
+  --blue-soft: var(--ed-wash-solid) !important;
+  --blue-link: var(--ed-ink-secondary) !important;
+
+  --mint-bg: rgba(255, 255, 255, 0.92) !important;
+  --mint-text: #1c5b3b !important;
+  --done-bg: var(--ed-accent) !important;
+  --amber-bg: rgba(255, 255, 255, 0.92) !important;
+  --amber-text: #8a561e !important;
+  --sky-bg: rgba(255, 255, 255, 0.92) !important;
+  --sky-text: var(--ed-ink) !important;
+  --danger: #9f3535 !important;
+  --danger-soft: #f7ebeb !important;
+  --gold: #9a7424 !important;
+
+  --radius-card: 0px !important;
+  --radius-md: 0px !important;
+  --radius-pill: 999px !important;
+  --shadow-card: none !important;
+  --shadow-hover: 0 4px 16px rgba(15, 23, 34, 0.08) !important;
+
+  --font-display: Georgia, 'Times New Roman', serif !important;
+  --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif !important;
+}
+
+/* 6 Switchable Calm Palettes */
+[data-palette="sage"] {
+  --ed-page-bg: #f6f8f6;
+  --ed-surface-subtle: #eff3ef;
+  --ed-wash-start: #c8d8c6;
+  --ed-wash-end: #e1ebe0;
+  --ed-wash-solid: #e7efe6;
+  --ed-wash-ink: #1b2b1e;
+  --ed-ink: #18241a;
+  --ed-accent: #223525;
+  --ed-accent-hover: #314b35;
+  --ed-line: #dfe7df;
+  --ed-line-strong: #c2d0c2;
+}
+
+[data-palette="sand"] {
+  --ed-page-bg: #f9f7f4;
+  --ed-surface-subtle: #f3efe9;
+  --ed-wash-start: #dfd3c3;
+  --ed-wash-end: #efe7dc;
+  --ed-wash-solid: #f1eae0;
+  --ed-wash-ink: #29221c;
+  --ed-ink: #241e19;
+  --ed-accent: #2c241d;
+  --ed-accent-hover: #42362c;
+  --ed-line: #e6dfd6;
+  --ed-line-strong: #cfc4b6;
+}
+
+[data-palette="slate"] {
+  --ed-page-bg: #f5f7fa;
+  --ed-surface-subtle: #edf1f6;
+  --ed-wash-start: #c1d0e0;
+  --ed-wash-end: #dce5f0;
+  --ed-wash-solid: #e4ebf3;
+  --ed-wash-ink: #162230;
+  --ed-ink: #141f2b;
+  --ed-accent: #1b2d42;
+  --ed-accent-hover: #284260;
+  --ed-line: #dde4ec;
+  --ed-line-strong: #c0ccd9;
+}
+
+[data-palette="mono"] {
+  --ed-page-bg: #f7f7f7;
+  --ed-surface-subtle: #f0f0f0;
+  --ed-wash-start: #e2e4e6;
+  --ed-wash-end: #efefef;
+  --ed-wash-solid: #ededed;
+  --ed-wash-ink: #141414;
+  --ed-ink: #121212;
+  --ed-accent: #181818;
+  --ed-accent-hover: #333333;
+  --ed-line: #e4e4e4;
+  --ed-line-strong: #c8c8c8;
+}
+
+[data-palette="clay"] {
+  --ed-page-bg: #faf7f5;
+  --ed-surface-subtle: #f4eeea;
+  --ed-wash-start: #e1cbc0;
+  --ed-wash-end: #f1e3dc;
+  --ed-wash-solid: #f2e7e1;
+  --ed-wash-ink: #2c1f1a;
+  --ed-ink: #261b16;
+  --ed-accent: #36231c;
+  --ed-accent-hover: #4e342a;
+  --ed-line: #e8ddd7;
+  --ed-line-strong: #d3c1b8;
+}
+
+/* Dark Mode (brand new for PuzzleSwap!) */
+[data-theme="dark"], body.theme-dark {
+  --ed-page-bg: #0f151a;
+  --ed-surface: #151d23;
+  --ed-surface-subtle: #1c262e;
+  --ed-wash-start: #1d313a;
+  --ed-wash-end: #17262d;
+  --ed-wash-solid: #1b2c34;
+  --ed-wash-ink: #eaf2f5;
+  --ed-ink: #edf2f5;
+  --ed-ink-secondary: #a8b7c1;
+  --ed-ink-muted: #768894;
+  --ed-accent: #e6eff3;
+  --ed-accent-hover: #ffffff;
+  --ed-accent-text: #111b21;
+  --ed-line: #24313b;
+  --ed-line-strong: #374956;
+  --mint-bg: rgba(15, 21, 26, 0.88) !important;
+  --mint-text: #6ee7b7 !important;
+  --amber-bg: rgba(15, 21, 26, 0.88) !important;
+  --amber-text: #fcd34d !important;
+  --sky-bg: rgba(15, 21, 26, 0.88) !important;
+  --sky-text: #e6eff3 !important;
+  --danger: #e57373 !important;
+  --danger-soft: rgba(229, 115, 115, 0.16) !important;
+}
+
+[data-theme="dark"][data-palette="sage"], body.theme-dark[data-palette="sage"] { --ed-wash-start: #1f3123; --ed-wash-end: #18261b; --ed-wash-solid: #1c2c20; }
+[data-theme="dark"][data-palette="sand"], body.theme-dark[data-palette="sand"] { --ed-wash-start: #2e2720; --ed-wash-end: #221d18; --ed-wash-solid: #28221c; }
+[data-theme="dark"][data-palette="slate"], body.theme-dark[data-palette="slate"] { --ed-wash-start: #1c2a3a; --ed-wash-end: #16212e; --ed-wash-solid: #1a2736; }
+[data-theme="dark"][data-palette="mono"], body.theme-dark[data-palette="mono"] { --ed-wash-start: #232323; --ed-wash-end: #1b1b1b; --ed-wash-solid: #202020; }
+[data-theme="dark"][data-palette="clay"], body.theme-dark[data-palette="clay"] { --ed-wash-start: #32241e; --ed-wash-end: #241a16; --ed-wash-solid: #2b1f1a; }
+
+/* Slim Top Utility Strip (HyperEyz Mirror) */
+.ed-utility-strip {
+  background: var(--ed-accent);
+  color: var(--ed-accent-text);
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+}
+
+.ed-utility-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 7px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.ed-utility-label { opacity: 0.85; font-weight: 500; }
+
+.ed-utility-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ed-palette-swatches { display: flex; align-items: center; gap: 6px; }
+
+.ed-palette-swatch {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  background: var(--sw);
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.14s, border-color 0.14s;
+}
+
+[data-theme="dark"] .ed-palette-swatch { border-color: rgba(17, 27, 33, 0.4); }
+.ed-palette-swatch:hover { transform: scale(1.2); }
+.ed-palette-swatch.active {
+  border-color: var(--ed-accent-text);
+  transform: scale(1.18);
+  box-shadow: 0 0 0 1.5px var(--ed-accent-text);
+}
+
+.ed-utility-sep { width: 1px; height: 12px; background: currentColor; opacity: 0.25; }
+
+.ed-utility-btn {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 500;
+  opacity: 0.85;
+  cursor: pointer;
+  padding: 0;
+}
+
+.ed-utility-btn:hover { opacity: 1; text-decoration: underline; }
+
+/* Editorial Navbar */
+.brand-grid-icon {
+  color: var(--ed-ink) !important;
+}
+
+.brand-name {
+  font-family: var(--font-display) !important;
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+}
+
+/* Calm Atmospheric Wash Header Band */
+.library-header {
+  background: linear-gradient(115deg, var(--ed-wash-start) 0%, var(--ed-wash-end) 100%);
+  border: 1px solid var(--ed-line);
+  padding: 26px 28px !important;
+  margin-bottom: 4px;
+}
+
+.page-title {
+  font-family: var(--font-display) !important;
+  font-size: 1.85rem !important;
+  font-weight: 700 !important;
+  color: var(--ed-wash-ink) !important;
+}
+
+.page-sub {
+  color: var(--ed-wash-ink) !important;
+  opacity: 0.78;
+}
+
+/* Rounded Tabs, Filter Pills & Buttons (Single Monochrome Accent) */
+.btn-primary,
+.btn-outline,
+.btn-danger-outline,
+.filter-pill,
+.search-input-wrap,
+.sort-select,
+.nav-icon-btn,
+.nav-signout-btn,
+.completed-toggle-btn {
+  border-radius: 999px !important;
+}
+
+.btn-primary {
+  background: var(--ed-accent) !important;
+  color: var(--ed-accent-text) !important;
+  border: 1px solid var(--ed-accent) !important;
+}
+
+.btn-primary:hover {
+  background: var(--ed-accent-hover) !important;
+  border-color: var(--ed-accent-hover) !important;
+}
+
+.btn-outline.active {
+  background: var(--ed-wash-solid) !important;
+  border-color: var(--ed-ink) !important;
+  color: var(--ed-ink) !important;
+}
+
+.filter-pill.active {
+  background: var(--ed-accent) !important;
+  color: var(--ed-accent-text) !important;
+  border-color: var(--ed-accent) !important;
+}
+
+.filter-pill:hover:not(.active) {
+  border-color: var(--ed-ink) !important;
+  color: var(--ed-ink) !important;
+}
+
+.search-input-wrap:focus-within {
+  border-color: var(--ed-ink) !important;
+  box-shadow: none !important;
+}
+
+.btn-link { color: var(--ed-ink) !important; }
+
+/* SOLID SQUARE-CORNER (0px) PUZZLE IMAGE CARDS & MODALS */
+.puzzle-card,
+.card-photo-wrap,
+.card-photo,
+.card-photo-fallback,
+.detail-hero-wrap,
+.detail-hero-img,
+.modal,
+.info-tile,
+.bulk-bar,
+.empty-state,
+.auth-card,
+.comment-item {
+  border-radius: 0px !important;
+  box-shadow: none !important;
+}
+
+.puzzle-card {
+  border: 1px solid var(--ed-line) !important;
+}
+
+.puzzle-card:hover {
+  border-color: var(--ed-ink) !important;
+  transform: translateY(-2px);
+}
+
+.puzzle-card.selected {
+  border: 2px solid var(--ed-ink) !important;
+  box-shadow: none !important;
+}
+
+.card-photo-wrap {
+  border-bottom: 1px solid var(--ed-line);
+  background: var(--ed-surface-subtle) !important;
+}
+
+.card-title,
+.detail-title,
+.modal-head h2,
+.empty-state h3 {
+  font-family: var(--font-display) !important;
+}
+
+/* Crisp square corner photo status tags (calm & restrained) */
+.card-status-pill,
+.card-badge-done {
+  border-radius: 0px !important;
+  top: auto !important;
+  bottom: 0 !important;
+  right: 0 !important;
+  box-shadow: none !important;
+  font-size: 0.69rem !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  padding: 4px 9px !important;
+}
+
+.card-badge-done {
+  left: 0 !important;
+  right: auto !important;
+  color: var(--ed-accent-text) !important;
+}
+
+.card-bulk-check {
+  border-radius: 0px !important;
+  border-color: var(--ed-ink) !important;
+}
+
+.puzzle-card.selected .card-bulk-check {
+  background: var(--ed-accent) !important;
+  color: var(--ed-accent-text) !important;
+}
+
+.bulk-bar {
+  background: var(--ed-wash-solid) !important;
+  border-color: var(--ed-line-strong) !important;
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] select,
+[data-theme="dark"] textarea {
+  background: var(--ed-surface-subtle);
+  color: var(--ed-ink);
+  border-color: var(--ed-line-strong);
+}
+
+@media (max-width: 640px) {
+  .ed-utility-label { display: none; }
+}
